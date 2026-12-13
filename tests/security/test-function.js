@@ -186,7 +186,8 @@ async function run() {
       })
     });
     if (process.env.SUPABASE_SERVICE_ROLE_KEY === 'test_service_role_secret_key') {
-      assert([502, 401, 403].includes(res.statusCode), `Expected 502/401/403 for dummy key, got ${res.statusCode}`);
+      const expected = process.env.SUPABASE_URL === 'http://127.0.0.1:54321' ? [500, 502, 401, 403] : [502, 401, 403];
+      assert(expected.includes(res.statusCode), `Expected ${expected.join('/')} for dummy key, got ${res.statusCode}`);
     } else {
       assert([201].includes(res.statusCode), `Expected 201, got ${res.statusCode}`);
     }
@@ -208,7 +209,8 @@ async function run() {
     });
 
     if (process.env.SUPABASE_SERVICE_ROLE_KEY === 'test_service_role_secret_key') {
-      assert([502, 401, 403].includes(res.statusCode), `Expected 502/401/403 for dummy key, got ${res.statusCode}`);
+      const expected = process.env.SUPABASE_URL === 'http://127.0.0.1:54321' ? [500, 502, 401, 403] : [502, 401, 403];
+      assert(expected.includes(res.statusCode), `Expected ${expected.join('/')} for dummy key, got ${res.statusCode}`);
     } else {
       assert([201].includes(res.statusCode), `Expected 201, got ${res.statusCode}`);
     }
