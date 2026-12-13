@@ -4,9 +4,10 @@
   "description": "Builtbyus - Neo-brutalist design and social ads studio website",
   "main": "server.js",
   "scripts": {
+    "build": "node scripts/build-config.js",
     "dev": "node server.js",
     "start": "node server.js",
-    "test:security": "node security-tests/run-all.js"
+    "test:security": "node tests/security/run-all.js"
   },
   "keywords": [
     "neo-brutalist",
@@ -18,7 +19,9 @@
   "dependencies": {
     "@supabase/supabase-js": "^2.117.2",
     "@upstash/redis": "^1.39.0",
-    "puppeteer-core": "^25.12.0",
-    "zod": "^4.6.5"
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^25.19.0"
   }
 }

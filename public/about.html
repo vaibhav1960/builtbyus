@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>About Us — Meet The Builtbyus Team | Builtbyus Studio</title>
+  <meta name="description" content="Meet the team behind Builtbyus Studio: Dimple Suru, Vaibhav Chawda, Krina Sangani, and Karan Chaudhary building logos, websites, and high-ROI ads." />
+  <meta name="author" content="Builtbyus Studio" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://builtbyus.co.in/about" />
+  <meta name="theme-color" content="#e8e6df" />
+
+  <link rel="icon" type="image/svg+xml" href="/assets/images/icons/favicon.svg" />
+  <link rel="alternate icon" href="/assets/images/icons/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/assets/images/branding/logo.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://builtbyus.co.in/about" />
+  <meta property="og:site_name" content="Builtbyus Studio" />
+  <meta property="og:title" content="About Us — Meet The Builtbyus Team | Builtbyus Studio" />
+  <meta property="og:description" content="The people behind the madness: design, full-stack systems, client strategy, and marketing." />
+  <meta property="og:image" content="https://builtbyus.co.in/assets/images/social/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://builtbyus.co.in/about" />
+  <meta name="twitter:title" content="About Us — Builtbyus Studio" />
+  <meta name="twitter:description" content="Meet the four builders and strategists behind Builtbyus Studio." />
+  <meta name="twitter:image" content="https://builtbyus.co.in/assets/images/social/og-image.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About Builtbyus Studio",
+    "url": "https://builtbyus.co.in/about",
+    "description": "Meet the team behind Builtbyus Studio crafting brand identities, custom websites, and ad campaigns."
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;0,800;0,900;1,900&family=Isometra&family=Lilita+One&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#e8e6df',
+            paper: '#ffffff',
+            ink: '#141414',
+            orange: '#ff4d00',
+            yellow: '#ffc72e',
+          },
+          fontFamily: {
+            display: ["'Lilita One'", 'Archivo', 'Arial Black', 'sans-serif'],
+            lilita: ["'Lilita One'", 'sans-serif'],
+            isometra: ["'Isometra'", 'serif'],
+            body: ['Space Grotesk', 'Arial', 'sans-serif'],
+            sans: ['Space Grotesk', 'Arial', 'sans-serif'],
+          },
+          borderRadius: {
+            '2xl': '1rem',
+            '3xl': '1.5rem',
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/global.css" />
+  <link rel="stylesheet" href="/assets/css/home.css" />
+</head>
+<body class="antialiased min-h-screen">
+
+  <!-- ================= NAVBAR ================= -->
+  <header id="mainHeader">
+    <nav id="mainNav" class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-7">
+      <a href="/" class="flex items-center gap-2.5" aria-label="Builtbyus Homepage">
+        <img src="/assets/images/branding/navbar-logo.png" alt="Builtbyus Studio - Logo &amp; Web Design Agency" width="40" height="40" decoding="async" class="size-10 rounded-xl border-2 border-ink bg-paper object-contain p-0.5 shadow-[2px_2px_0_0_#141414]" />
+        <span class="font-display text-xl font-black tracking-tight">Builtby<span class="text-orange">us</span></span>
+      </a>
+
+      <div class="hidden items-center gap-8 md:flex">
+        <a href="/services" class="font-display text-sm font-bold tracking-wide transition-colors hover:text-orange">SERVICES</a>
+        <a href="/work" class="font-display text-sm font-bold tracking-wide transition-colors hover:text-orange">WORK</a>
+        <a href="/why-us" class="font-display text-sm font-bold tracking-wide transition-colors hover:text-orange">WHY US</a>
+        <a href="/about" class="font-display text-sm font-bold tracking-wide transition-colors hover:text-orange">ABOUT</a>
+        <button onclick="openModal()" class="relative group inline-flex items-center justify-center p-[2px] rounded-full overflow-hidden font-display text-sm font-bold transition-transform hover:-translate-y-0.5 active:translate-y-0 shadow-[0_0_15px_rgba(255,215,0,0.25)]">
+          <span class="golden-beam pointer-events-none"></span>
+          <span class="relative z-10 flex items-center justify-center rounded-full bg-ink px-5 py-2.5 text-cream transition-colors group-hover:bg-orange">
+            START A PROJECT
+          </span>
+        </button>
+      </div>
+
+      <button onclick="toggleMobileMenu()" class="grid size-10 place-items-center rounded-lg border-2 border-ink md:hidden" aria-label="Toggle menu">
+        <div class="flex w-5 flex-col gap-1.5">
+          <span class="h-0.5 w-full bg-ink"></span>
+          <span class="h-0.5 w-full bg-ink"></span>
+          <span class="h-0.5 w-full bg-ink"></span>
+        </div>
+      </button>
+    </nav>
+
+    <div id="mobileMenu" class="hidden border-t-2 border-ink bg-cream px-6 py-6 md:hidden">
+      <div class="flex flex-col gap-4 font-display font-bold">
+        <a href="/services" onclick="toggleMobileMenu()" class="text-base hover:text-orange">SERVICES</a>
+        <a href="/work" onclick="toggleMobileMenu()" class="text-base hover:text-orange">WORK</a>
+        <a href="/why-us" onclick="toggleMobileMenu()" class="text-base hover:text-orange">WHY US</a>
+        <a href="/about" onclick="toggleMobileMenu()" class="text-base hover:text-orange">ABOUT</a>
+        <button onclick="openModal(); toggleMobileMenu();" class="relative group mt-2 flex w-full items-center justify-center p-[2px] rounded-full overflow-hidden font-display text-sm font-bold shadow-[0_0_15px_rgba(255,215,0,0.25)]">
+          <span class="golden-beam pointer-events-none"></span>
+          <span class="relative z-10 flex w-full items-center justify-center rounded-full bg-ink py-3 text-center text-sm font-bold text-cream">
+            START A PROJECT
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= STUDIO PILLARS ================= -->
+    <section class="mx-auto max-w-7xl px-4 pt-24 pb-14 sm:px-6 sm:pt-28 sm:pb-20">
+      <div class="mb-10">
+        <p class="font-display text-sm font-bold tracking-[0.2em] text-orange">ABOUT BUILTBYUS</p>
+        <h1 class="mt-2 font-display text-4xl font-black uppercase tracking-tight sm:text-6xl text-ink">THE PEOPLE BEHIND THE MADNESS</h1>
+      </div>
+      <div class="grid gap-5 md:grid-cols-3">
+        <div class="rounded-3xl border-2 border-ink bg-yellow p-6 shadow-[5px_5px_0_0_#141414]">
+          <p class="font-display text-xs font-black tracking-[0.18em] text-ink/75 uppercase">PHILOSOPHY</p>
+          <h2 class="mt-2 font-display text-2xl font-black uppercase text-ink">REAL BUSINESSES FIRST</h2>
+          <p class="mt-2 text-sm font-medium leading-relaxed text-ink/85">
+            Logos, websites, and ads made to earn attention and enquiries in real markets — not bloated portfolios made solely for awards.
+          </p>
+        </div>
+        <div class="rounded-3xl border-2 border-ink bg-paper p-6 shadow-[5px_5px_0_0_#141414]">
+          <p class="font-display text-xs font-black tracking-[0.18em] text-orange uppercase">DISCIPLINE</p>
+          <h2 class="mt-2 font-display text-2xl font-black uppercase text-ink">FOUR SPECIALISTS. ONE UNIT.</h2>
+          <p class="mt-2 text-sm font-medium leading-relaxed text-ink/80">
+            Design, engineering, operations, CRM strategy, and paid growth work continuously together from brief to post-launch.
+          </p>
+        </div>
+        <div class="rounded-3xl border-2 border-ink bg-cream p-6 shadow-[5px_5px_0_0_#141414]">
+          <p class="font-display text-xs font-black tracking-[0.18em] text-orange uppercase">SPEED</p>
+          <h2 class="mt-2 font-display text-2xl font-black uppercase text-ink">DECISIVE TURNAROUND</h2>
+          <p class="mt-2 text-sm font-medium leading-relaxed text-ink/80">
+            Under 24-hour brief responses and lean, accountable shipping focused on getting your storefront or campaign live quickly.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TEAM GRID (FOUR SUSPECTS) ================= -->
+    <section class="border-t-2 border-ink bg-paper">
+      <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p class="font-display text-sm font-bold tracking-[0.2em] text-orange">FOUR SUSPECTS</p>
+            <h2 class="mt-2 font-display text-3xl font-black uppercase tracking-tight sm:text-5xl">MEET THE TEAM</h2>
+          </div>
+          <a href="/services" class="inline-flex items-center gap-2 rounded-full border-2 border-ink bg-cream px-5 py-2.5 font-display text-xs font-bold transition-colors hover:bg-yellow">
+            SEE WHAT WE BUILD →
+          </a>
+        </div>
+
+        <div class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <!-- Founder 1: Dimple Suru -->
+          <article class="flex h-full flex-col justify-between gap-5 rounded-3xl border-2 border-ink bg-cream p-5 shadow-[5px_5px_0_0_#141414]">
+            <div>
+              <span class="font-display text-[10px] font-bold text-orange tracking-widest uppercase">FRONTEND &amp; UI/UX</span>
+              <h3 class="mt-1 font-display text-xl font-black leading-tight tracking-tight">DIMPLE SURU</h3>
+              <p class="mt-2.5 text-sm font-medium leading-relaxed text-ink/75">Crafting intuitive interfaces, bold visual systems, and seamless digital experiences that make brands impossible to ignore.</p>
+            </div>
+            <div class="flex gap-2.5 pt-2">
+              <a href="https://www.instagram.com/soundsgood._03/?hl=en" target="_blank" rel="noopener noreferrer" class="grid size-9 place-items-center rounded-lg border-2 border-ink bg-paper transition-transform hover:-translate-y-0.5" aria-label="Dimple Suru Instagram">
+                <svg viewBox="0 0 24 24" class="size-4">
+                  <defs>
+                    <linearGradient id="ig-gradient-dimple" x1="0" y1="1" x2="1" y2="0">
+                      <stop offset="0" stop-color="#FEDA75"></stop>
+                      <stop offset="0.25" stop-color="#FA7E1E"></stop>
+                      <stop offset="0.5" stop-color="#D62976"></stop>
+                      <stop offset="0.75" stop-color="#962FBF"></stop>
+                      <stop offset="1" stop-color="#4F5BD5"></stop>
+                    </linearGradient>
+                  </defs>
+                  <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="url(#ig-gradient-dimple)"></rect>
+                  <rect x="5.6" y="5.6" width="12.8" height="12.8" rx="4.2" fill="none" stroke="#fff" stroke-width="1.8"></rect>
+                  <circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.8"></circle>
+                  <circle cx="17.2" cy="6.9" r="1.2" fill="#fff"></circle>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/dimple-suru/" target="_blank" rel="noopener noreferrer" class="grid size-9 place-items-center rounded-lg border-2 border-ink bg-paper transition-transform hover:-translate-y-0.5" aria-label="Dimple Suru LinkedIn">
+                <svg viewBox="0 0 24 24" class="size-4">
+                  <rect x="1.5" y="1.5" width="21" height="21" rx="4.5" fill="#0A66C2"></rect>
+                  <circle cx="6.4" cy="6.6" r="1.8" fill="#fff"></circle>
+                  <rect x="4.8" y="9.6" width="3.2" height="9.2" fill="#fff"></rect>
+                  <path d="M10.2 9.6h3.05v1.3a3.32 3.32 0 0 1 2.93-1.5c2.2 0 3.62 1.4 3.62 4.05v5.35h-3.2v-4.85c0-1.25-.5-2-1.62-2-1 0-1.58.66-1.58 2v4.85h-3.2Z" fill="#fff"></path>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Founder 2: Vaibhav Chawda -->
+          <article class="flex h-full flex-col justify-between gap-5 rounded-3xl border-2 border-ink bg-cream p-5 shadow-[5px_5px_0_0_#141414]">
+            <div>
+              <span class="font-display text-[10px] font-bold text-orange tracking-widest uppercase">BACKEND &amp; OPERATIONS</span>
+              <h3 class="mt-1 font-display text-xl font-black leading-tight tracking-tight">VAIBHAV CHAWDA</h3>
+              <p class="mt-2.5 text-sm font-medium leading-relaxed text-ink/75">Building reliable digital systems and driving business operations that turn ideas into scalable, working products.</p>
+            </div>
+            <div class="flex gap-2.5 pt-2">
+              <a href="https://www.instagram.com/_.vaibhav.______/?hl=en" target="_blank" rel="noopener noreferrer" class="grid size-9 place-items-center rounded-lg border-2 border-ink bg-paper transition-transform hover:-translate-y-0.5" aria-label="Vaibhav Chawda Instagram">
+                <svg viewBox="0 0 24 24" class="size-4">
+                  <defs>
+                    <linearGradient id="ig-gradient-vaibhav" x1="0" y1="1" x2="1" y2="0">
+                      <stop offset="0" stop-color="#FEDA75"></stop>
+                      <stop offset="0.25" stop-color="#FA7E1E"></stop>
+                      <stop offset="0.5" stop-color="#D62976"></stop>
+                      <stop offset="0.75" stop-color="#962FBF"></stop>
+                      <stop offset="1" stop-color="#4F5BD5"></stop>
+                    </linearGradient>
+                  </defs>
+                  <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="url(#ig-gradient-vaibhav)"></rect>
+                  <rect x="5.6" y="5.6" width="12.8" height="12.8" rx="4.2" fill="none" stroke="#fff" stroke-width="1.8"></rect>
+                  <circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.8"></circle>
+                  <circle cx="17.2" cy="6.9" r="1.2" fill="#fff"></circle>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/vaibhav-chawda-542545282/" target="_blank" rel="noopener noreferrer" class="grid size-9 place-items-center rounded-lg border-2 border-ink bg-paper transition-transform hover:-translate-y-0.5" aria-label="Vaibhav Chawda LinkedIn">
+                <svg viewBox="0 0 24 24" class="size-4">
+                  <rect x="1.5" y="1.5" width="21" height="21" rx="4.5" fill="#0A66C2"></rect>
+                  <circle cx="6.4" cy="6.6" r="1.8" fill="#fff"></circle>
+                  <rect x="4.8" y="9.6" width="3.2" height="9.2" fill="#fff"></rect>
+                  <path d="M10.2 9.6h3.05v1.3a3.32 3.32 0 0 1 2.93-1.5c2.2 0 3.62 1.4 3.62 4.05v5.35h-3.2v-4.85c0-1.25-.5-2-1.62-2-1 0-1.58.66-1.58 2v4.85h-3.2Z" fill="#fff"></path>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Founder 3: Krina Sangani -->
+          <article class="flex h-full flex-col justify-between gap-5 rounded-3xl border-2 border-ink bg-cream p-5 shadow-[5px_5px_0_0_#141414]">
+            <div>
+              <span class="font-display text-[10px] font-bold text-orange tracking-widest uppercase">CRM &amp; CLIENT STRATEGY</span>
+              <h3 class="mt-1 font-display text-xl font-black leading-tight tracking-tight">KRINA SANGANI</h3>
+              <p class="mt-2.5 text-sm font-medium leading-relaxed text-ink/75">Translating client requirements into clear solutions while managing relationships, workflows, and the details that keep projects moving.</p>
+            </div>
+            <div class="flex gap-2.5 pt-2">
+              <a href="https://www.instagram.com/kriiiiriiiina/?hl=en" target="_blank" rel="noopener noreferrer" class="grid size-9 place-items-center rounded-lg border-2 border-ink bg-paper transition-transform hover:-translate-y-0.5" aria-label="Krina Sangani Instagram">
+                <svg viewBox="0 0 24 24" class="size-4">
+                  <defs>
+                    <linearGradient id="ig-gradient-krina" x1="0" y1="1" x2="1" y2="0">
+                      <stop offset="0" stop-color="#FEDA75"></stop>
+                      <stop offset="0.25" stop-color="#FA7E1E"></stop>
+                      <stop offset="0.5" stop-color="#D62976"></stop>
+                      <stop offset="0.75" stop-color="#962FBF"></stop>
+                      <stop offset="1" stop-color="#4F5BD5"></stop>
+                    </linearGradient>
+                  </defs>
+                  <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="url(#ig-gradient-krina)"></rect>
+                  <rect x="5.6" y="5.6" width="12.8" height="12.8" rx="4.2" fill="none" stroke="#fff" stroke-width="1.8"></rect>
+                  <circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.8"></circle>
+                  <circle cx="17.2" cy="6.9" r="1.2" fill="#fff"></circle>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/krina-sangani-508b03249/" target="_blank" rel="noopener noreferrer" class="grid size-9 place-items-center rounded-lg border-2 border-ink bg-paper transition-transform hover:-translate-y-0.5" aria-label="Krina Sangani LinkedIn">
+                <svg viewBox="0 0 24 24" class="size-4">
+                  <rect x="1.5" y="1.5" width="21" height="21" rx="4.5" fill="#0A66C2"></rect>
+                  <circle cx="6.4" cy="6.6" r="1.8" fill="#fff"></circle>
+                  <rect x="4.8" y="9.6" width="3.2" height="9.2" fill="#fff"></rect>
+                  <path d="M10.2 9.6h3.05v1.3a3.32 3.32 0 0 1 2.93-1.5c2.2 0 3.62 1.4 3.62 4.05v5.35h-3.2v-4.85c0-1.25-.5-2-1.62-2-1 0-1.58.66-1.58 2v4.85h-3.2Z" fill="#fff"></path>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Founder 4: Karan Chaudhary -->
+          <article class="flex h-full flex-col justify-between gap-5 rounded-3xl border-2 border-ink bg-cream p-5 shadow-[5px_5px_0_0_#141414]">
+            <div>
+              <span class="font-display text-[10px] font-bold text-orange tracking-widest uppercase">SEO &amp; MARKETING</span>
+              <h3 class="mt-1 font-display text-xl font-black leading-tight tracking-tight">KARAN CHAUDHARY</h3>
+              <p class="mt-2.5 text-sm font-medium leading-relaxed text-ink/75">Driving traffic, optimizing visibility, and scaling revenue through data-driven SEO and high-ROI marketing strategies.</p>
+            </div>
+            <div class="flex gap-2.5 pt-2">
+              <a href="https://www.linkedin.com/in/karan-chaudhary-846664319?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="grid size-9 place-items-center rounded-lg border-2 border-ink bg-paper transition-transform hover:-translate-y-0.5" aria-label="Karan Chaudhary LinkedIn">
+                <svg viewBox="0 0 24 24" class="size-4">
+                  <rect x="1.5" y="1.5" width="21" height="21" rx="4.5" fill="#0A66C2"></rect>
+                  <circle cx="6.4" cy="6.6" r="1.8" fill="#fff"></circle>
+                  <rect x="4.8" y="9.6" width="3.2" height="9.2" fill="#fff"></rect>
+                  <path d="M10.2 9.6h3.05v1.3a3.32 3.32 0 0 1 2.93-1.5c2.2 0 3.62 1.4 3.62 4.05v5.35h-3.2v-4.85c0-1.25-.5-2-1.62-2-1 0-1.58.66-1.58 2v4.85h-3.2Z" fill="#fff"></path>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BOTTOM CTA ================= -->
+    <section id="contact" class="scroll-mt-20 border-t-2 border-ink bg-ink text-cream">
+      <div class="mx-auto max-w-7xl px-4 py-20 text-center sm:px-6 sm:py-28">
+        <svg viewBox="0 0 64 64" class="mx-auto size-10 text-orange" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round">
+          <line x1="32" y1="10" x2="32" y2="54"></line>
+          <line x1="12.9" y1="21" x2="51.1" y2="43"></line>
+          <line x1="12.9" y1="43" x2="51.1" y2="21"></line>
+        </svg>
+        <h2 class="mt-6 font-display text-[clamp(2.25rem,7vw,5.5rem)] font-black uppercase leading-[0.95] tracking-tight">
+          Got an idea?<span class="block text-orange">Let&#x27;s build it.</span>
+        </h2>
+        <p class="mx-auto mt-5 max-w-md text-base font-medium text-cream/70 sm:text-lg">
+          Reach out directly with your project idea — we review every brief personally.
+        </p>
+        <div class="mt-8 flex flex-wrap justify-center gap-3">
+          <button onclick="openModal()" class="rounded-full bg-orange px-8 py-4 font-display text-sm font-bold text-cream shadow-[5px_5px_0_0_#ffc72e] transition-transform hover:-translate-y-0.5 sm:text-base">
+            START A PROJECT
+          </button>
+          <a href="/work" class="rounded-full border-2 border-cream px-8 py-4 font-display text-sm font-bold transition-colors hover:bg-cream hover:text-ink sm:text-base">
+            SEE OUR WORK
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="border-t-2 border-orange/30 bg-ink text-cream">
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6">
+      <div class="flex flex-col gap-10 md:flex-row md:justify-between">
+        <div>
+          <a href="/" class="flex items-center gap-2.5" aria-label="Builtbyus Homepage">
+            <img src="/assets/images/branding/logo.png" alt="Builtbyus Studio - Design &amp; Social Ads" width="40" height="40" loading="lazy" decoding="async" class="size-10 rounded-xl border-2 border-cream/20 bg-paper object-contain p-0.5 shadow-[2px_2px_0_0_#ff4d00]" />
+            <span class="font-display text-xl font-black tracking-tight text-cream">Builtby<span class="text-orange">us</span></span>
+          </a>
+          <nav class="mt-5 flex flex-wrap gap-x-6 gap-y-3">
+            <a href="/services" class="font-display text-xs font-bold tracking-[0.14em] text-cream/70 transition-colors hover:text-orange">SERVICES</a>
+            <a href="/work" class="font-display text-xs font-bold tracking-[0.14em] text-cream/70 transition-colors hover:text-orange">WORK</a>
+            <a href="/why-us" class="font-display text-xs font-bold tracking-[0.14em] text-cream/70 transition-colors hover:text-orange">WHY US</a>
+            <a href="/about" class="font-display text-xs font-bold tracking-[0.14em] text-cream/70 transition-colors hover:text-orange">ABOUT</a>
+            <a href="/privacy.html" class="font-display text-xs font-bold tracking-[0.14em] text-cream/70 transition-colors hover:text-orange">PRIVACY</a>
+            <a href="/terms.html" class="font-display text-xs font-bold tracking-[0.14em] text-cream/70 transition-colors hover:text-orange">TERMS</a>
+            <a href="#contact" class="font-display text-xs font-bold tracking-[0.14em] text-cream/70 transition-colors hover:text-orange">CONTACT</a>
+          </nav>
+        </div>
+
+        <div>
+          <p class="font-display text-[0.6rem] font-black tracking-[0.18em] text-orange">FIND US HERE</p>
+          <div class="mt-3 flex flex-col gap-2.5">
+            <a href="https://www.instagram.com/builtbyus___/" target="_blank" rel="noopener noreferrer" class="group inline-flex w-fit items-center gap-2.5 font-display text-xs font-bold tracking-wide text-cream/70 transition-colors hover:text-cream">
+              <span class="grid size-7 place-items-center rounded-md bg-cream/10 transition-colors group-hover:bg-cream/20">
+                <svg viewBox="0 0 24 24" class="size-4">
+                  <defs>
+                    <linearGradient id="ig-grad-foot" x1="0" y1="1" x2="1" y2="0">
+                      <stop offset="0" stop-color="#FEDA75"></stop>
+                      <stop offset="0.25" stop-color="#FA7E1E"></stop>
+                      <stop offset="0.5" stop-color="#D62976"></stop>
+                      <stop offset="0.75" stop-color="#962FBF"></stop>
+                      <stop offset="1" stop-color="#4F5BD5"></stop>
+                    </linearGradient>
+                  </defs>
+                  <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="url(#ig-grad-foot)"></rect>
+                  <rect x="5.6" y="5.6" width="12.8" height="12.8" rx="4.2" fill="none" stroke="#fff" stroke-width="1.8"></rect>
+                  <circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.8"></circle>
+                  <circle cx="17.2" cy="6.9" r="1.2" fill="#fff"></circle>
+                </svg>
+              </span>
+              @builtbyus___
+            </a>
+            <a href="https://www.linkedin.com/company/builtbyus/" target="_blank" rel="noopener noreferrer" class="group inline-flex w-fit items-center gap-2.5 font-display text-xs font-bold tracking-wide text-cream/70 transition-colors hover:text-cream">
+              <span class="grid size-7 place-items-center rounded-md bg-cream/10 transition-colors group-hover:bg-cream/20">
+                <svg viewBox="0 0 24 24" class="size-4">
+                  <rect x="1.5" y="1.5" width="21" height="21" rx="4.5" fill="#0A66C2"></rect>
+                  <circle cx="6.4" cy="6.6" r="1.8" fill="#fff"></circle>
+                  <rect x="4.8" y="9.6" width="3.2" height="9.2" fill="#fff"></rect>
+                  <path d="M10.2 9.6h3.05v1.3a3.32 3.32 0 0 1 2.93-1.5c2.2 0 3.62 1.4 3.62 4.05v5.35h-3.2v-4.85c0-1.25-.5-2-1.62-2-1 0-1.58.66-1.58 2v4.85h-3.2Z" fill="#fff"></path>
+                </svg>
+              </span>
+              BUILTBYUS
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-cream/15 py-5 text-center font-display text-[0.7rem] font-bold tracking-[0.14em] text-cream/70 flex flex-wrap justify-center items-center gap-x-4 gap-y-2">
+      <span>© 2026 BUILTBYUS STUDIO — ALL RIGHTS RESERVED</span>
+      <span>•</span>
+      <a href="/privacy.html" class="underline underline-offset-4 hover:text-yellow transition-colors">PRIVACY POLICY</a>
+      <span>•</span>
+      <a href="/terms.html" class="underline underline-offset-4 hover:text-yellow transition-colors">TERMS OF SERVICE</a>
+    </div>
+  </footer>
+
+  <script src="/assets/js/navigation.js"></script>
+  <script src="/assets/js/site-chrome.js"></script>
+  <script src="/assets/js/contact.js"></script>
+  <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/analytics-tracker.js" defer></script>
+</body>
+</html>

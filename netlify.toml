@@ -1,9 +1,55 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
 # Netlify Configuration for Builtbyus Studio
 
 [build]
-  publish = "."
+  command = "node scripts/build-config.js"
+  publish = "public"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
 
 # Clean URL Rewrites
+[[redirects]]
+  from = "/services"
+  to = "/services.html"
+  status = 200
+
+[[redirects]]
+  from = "/services/"
+  to = "/services.html"
+  status = 200
+
+[[redirects]]
+  from = "/work"
+  to = "/work.html"
+  status = 200
+
+[[redirects]]
+  from = "/work/"
+  to = "/work.html"
+  status = 200
+
+[[redirects]]
+  from = "/why-us"
+  to = "/why-us.html"
+  status = 200
+
+[[redirects]]
+  from = "/why-us/"
+  to = "/why-us.html"
+  status = 200
+
+[[redirects]]
+  from = "/about"
+  to = "/about.html"
+  status = 200
+
+[[redirects]]
+  from = "/about/"
+  to = "/about.html"
+  status = 200
+
 [[redirects]]
   from = "/privacy"
   to = "/privacy.html"
@@ -13,6 +59,57 @@
   from = "/terms"
   to = "/terms.html"
   status = 200
+
+[[redirects]]
+  from = "/analytics"
+  to = "/analytics.html"
+  status = 200
+
+# Legacy Public Asset Compatibility Redirects
+[[redirects]]
+  from = "/logo.png"
+  to = "/assets/images/branding/logo.png"
+  status = 301
+
+[[redirects]]
+  from = "/navbar-logo.png"
+  to = "/assets/images/branding/navbar-logo.png"
+  status = 301
+
+[[redirects]]
+  from = "/favicon.svg"
+  to = "/assets/images/icons/favicon.svg"
+  status = 301
+
+[[redirects]]
+  from = "/favicon.png"
+  to = "/assets/images/icons/favicon.png"
+  status = 301
+
+[[redirects]]
+  from = "/og-image.png"
+  to = "/assets/images/social/og-image.png"
+  status = 301
+
+[[redirects]]
+  from = "/analytics.js"
+  to = "/assets/js/analytics-tracker.js"
+  status = 301
+
+[[redirects]]
+  from = "/work/sole.png"
+  to = "/assets/images/portfolio/sole.png"
+  status = 301
+
+[[redirects]]
+  from = "/work/trisha-jewellers.png"
+  to = "/assets/images/portfolio/trisha-jewellers.png"
+  status = 301
+
+[[redirects]]
+  from = "/work/washed.png"
+  to = "/assets/images/portfolio/washed.png"
+  status = 301
 
 # Custom 404 Error Page
 [[redirects]]
@@ -34,23 +131,21 @@
     Cross-Origin-Opener-Policy = "same-origin"
     Cross-Origin-Resource-Policy = "same-origin"
 
-# Cache Control for Static Media Assets
+# Analytics Dashboard: Strict noindex & explicit authorized Supabase Auth origin only
 [[headers]]
-  for = "/*.png"
+  for = "/analytics*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self' https://nirtydxacoujcbrbztyo.supabase.co; frame-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none';"
+
+# Cache Control for Static Media & Asset Bundles
+[[headers]]
+  for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=604800, immutable"
 
+# Never immutably cache build-time runtime config
 [[headers]]
-  for = "/*.jpg"
+  for = "/assets/js/analytics-config.js"
   [headers.values]
-    Cache-Control = "public, max-age=604800, immutable"
-
-[[headers]]
-  for = "/*.jpeg"
-  [headers.values]
-    Cache-Control = "public, max-age=604800, immutable"
-
-[[headers]]
-  for = "/*.svg"
-  [headers.values]
-    Cache-Control = "public, max-age=604800, immutable"
+    Cache-Control = "no-store, max-age=0"

@@ -1,0 +1,191 @@
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+body {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#pageWrapper {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.capsule-hidden-init {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.flip-perspective {
+  perspective: 1000px;
+  -webkit-perspective: 1000px;
+}
+
+.char-flip {
+  display: inline-block;
+  white-space: pre;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  will-change: transform, opacity;
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+  line-height: inherit;
+  vertical-align: top;
+}
+
+/* Scroll Split Card 3D styles */
+.split-card-item {
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.split-card-front {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: rotateY(0deg);
+  -webkit-transform: rotateY(0deg);
+  will-change: transform;
+}
+
+.split-card-back {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: rotateY(180deg);
+  -webkit-transform: rotateY(180deg);
+  will-change: transform;
+}
+
+/* Keyframe Animations */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 30s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes rot {
+  to { transform: rotate(360deg); }
+}
+
+.animate-rot {
+  animation: rot 14s linear infinite;
+}
+
+/* Counter-clockwise rotating golden border line */
+@keyframes rotAntiClockwise {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+.golden-beam {
+  position: absolute;
+  inset: -200%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg 210deg,
+    rgba(255, 199, 46, 0.25) 250deg,
+    rgba(255, 215, 0, 0.8) 290deg,
+    #ffd700 325deg,
+    #fff9b8 350deg,
+    transparent 360deg
+  );
+  animation: rotAntiClockwise 3s linear infinite;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Diagonal stripe texture */
+.bg-stripes-orange {
+  background-color: #ff4d00;
+  background-image: repeating-linear-gradient(
+    45deg,
+    #ff4d00,
+    #ff4d00 18px,
+    #ff5e17 18px,
+    #ff5e17 36px
+  );
+}
+
+/* Detached / Floating Navbar Animation */
+#mainHeader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 90;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  border-bottom: 2px solid var(--color-ink);
+  border-top: 0px solid transparent;
+  border-left: 0px solid transparent;
+  border-right: 0px solid transparent;
+  border-radius: 0;
+  box-shadow: 0 0 0 0 transparent;
+  background-color: rgba(232, 230, 223, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: top 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              width 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              max-width 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              border-radius 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              border 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              background-color 0.3s ease;
+}
+
+#mainHeader.nav-detached {
+  top: 0.75rem;
+  width: calc(100% - 1.5rem);
+  max-width: 1140px;
+  border: 2px solid var(--color-ink);
+  border-radius: 1.25rem;
+  box-shadow: 5px 5px 0px 0px var(--color-ink);
+  background-color: rgba(232, 230, 223, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+@media (min-width: 640px) {
+  #mainHeader.nav-detached {
+    top: 1rem;
+    width: calc(100% - 3rem);
+    border-radius: 9999px;
+  }
+}
+
+#mainNav {
+  transition: height 0.3s ease, padding 0.3s ease;
+}
+
+#mainHeader.nav-detached #mainNav {
+  height: 3.75rem;
+}
+
+#mainHeader.nav-detached.menu-open {
+  border-radius: 1.25rem !important;
+  overflow: hidden;
+}

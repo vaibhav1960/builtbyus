@@ -6,8 +6,15 @@
 *.key
 *.cert
 
-# Node modules & Logs
+# Node modules, Build Output & Logs
 node_modules/
+.netlify/
+dist/
+build/
+coverage/
+.cache/
+.tmp/
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*

@@ -1,0 +1,70 @@
+:root {
+  --color-cream: #e8e6df;
+  --color-paper: #ffffff;
+  --color-ink: #141414;
+  --color-orange: #ff4d00;
+  --color-yellow: #ffc72e;
+  --cursor-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 24 24'%3E%3Cpath d='M5.5 3.21V20.8c0 .45.54.67.85.35l4.86-4.86a.5.5 0 0 1 .35-.15h6.87c.45 0 .67-.54.35-.85L6.35 2.85a.5.5 0 0 0-.85.36Z' fill='%23141414' stroke='%23ffffff' stroke-width='1.4' stroke-linejoin='round'/%3E%3C/svg%3E") 6 3;
+  --cursor-point: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 24 24'%3E%3Cpath d='M5.5 3.21V20.8c0 .45.54.67.85.35l4.86-4.86a.5.5 0 0 1 .35-.15h6.87c.45 0 .67-.54.35-.85L6.35 2.85a.5.5 0 0 0-.85.36Z' fill='%23ff4d00' stroke='%23141414' stroke-width='1.4' stroke-linejoin='round'/%3E%3C/svg%3E") 6 3;
+}
+
+@media (pointer: fine) {
+  body {
+    cursor: var(--cursor-arrow), default;
+  }
+  a, button, [role="button"], label {
+    cursor: var(--cursor-point), pointer;
+  }
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: 'Space Grotesk', Arial, sans-serif;
+}
+
+::selection {
+  background: var(--color-orange);
+  color: var(--color-cream);
+}
+
+/* Google Font Classes */
+.isometra-regular {
+  font-family: "Isometra", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lilita-one-regular {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.font-display {
+  font-family: 'Lilita One', 'Archivo', 'Arial Black', sans-serif;
+}
+
+.font-lilita {
+  font-family: 'Lilita One', sans-serif;
+}
+
+.font-isometra {
+  font-family: 'Isometra', serif;
+}
+
+.dot-grid {
+  background-image: radial-gradient(rgba(20, 20, 20, 0.14) 1.5px, transparent 1.5px);
+  background-size: 28px 28px;
+}
+
+.text-outline {
+  -webkit-text-stroke: 2.5px var(--color-ink);
+  color: transparent;
+}
+
+@media (max-width: 640px) {
+  .text-outline {
+    -webkit-text-stroke: 1.5px var(--color-ink);
+  }
+}

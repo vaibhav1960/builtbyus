@@ -1,0 +1,59 @@
+body {
+  background-color: #0f1115;
+  color: #e2e8f0;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.card {
+  background-color: #1e2128;
+  border: 1px solid #334155;
+  border-radius: 0.75rem;
+}
+
+.chart-bar {
+  background-color: #3b82f6;
+  transition: height 0.3s ease, background-color 0.2s;
+  border-radius: 4px 4px 0 0;
+}
+
+.chart-bar:hover {
+  background-color: #60a5fa;
+}
+
+.bar-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 200px;
+  padding-top: 20px;
+  border-bottom: 1px solid #334155;
+  gap: 4px;
+}
+
+.bar-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  position: relative;
+}
+
+.tooltip {
+  display: none;
+  position: absolute;
+  bottom: 100%;
+  margin-bottom: 8px;
+  background: #0f1115;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  white-space: nowrap;
+  border: 1px solid #334155;
+  z-index: 10;
+}
+
+.bar-wrapper:hover .tooltip {
+  display: block;
+}
